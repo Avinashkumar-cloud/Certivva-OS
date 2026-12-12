@@ -1,0 +1,11 @@
+{
+  "gate": 1,
+  "date": "2026-12-12",
+  "accelerator": "QEMU TCG",
+  "checks": [
+    { "name": "test-boot", "passed": true },
+    { "name": "test-panic", "passed": true },
+    { "name": "test-double-fault", "passed": true }
+  ],
+  "overall_passed": true
+}

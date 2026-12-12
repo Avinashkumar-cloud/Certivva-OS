@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = ["boot", "cap", "compat", "drivers", "intent", "mem", "obj", "sched", "tools/xtask"]
+# kernel is built for targets/x86_64-certivva-kernel.json with -Z build-std
+exclude = ["kernel"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+authors = ["Certivva OS Contributors"]
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+lto = true
+codegen-units = 1

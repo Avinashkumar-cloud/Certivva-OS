@@ -1,0 +1,9 @@
+target/
+build/
+boot/limine/BOOTX64.EFI
+*.iso
+*.img
+*.qcow2
+*.log
+.DS_Store
+Thumbs.db

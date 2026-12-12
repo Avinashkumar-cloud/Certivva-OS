@@ -1,0 +1,5 @@
+[toolchain]
+# Pinned nightly for -Z build-std=core,alloc and bare-metal kernel features (ADR-0003).
+# Verified/adjusted during M1.1 once installed on host.
+channel = "nightly-2026-08-01"
+components = ["rust-src", "llvm-tools", "rustfmt", "clippy"]
